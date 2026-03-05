@@ -5,7 +5,7 @@
 
   <!-- Typing SVG -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=8245EC&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Building+Scalable+Web+Applications+%F0%9F%9A%80;Turning+Ideas+Into+Reality+%F0%9F%92%A1;Passionate+About+Clean+Code+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=4000&pause=1000&color=8245EC&center=true&vCenter=true&repeat=true&width=500&height=45&lines=Fullstack+Developer;MERN+Stack+Enthusiast;Tech+Innovator;UI%2FUX+Designer" alt="Typing SVG" />
   </a>
 
 </div>
@@ -13,7 +13,7 @@
 <!-- About Me Section -->
 ## <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp; About Me
 
-<img align="right" alt="Coding" width="320" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+<img align="right" alt="Rishirajsinh Rathod" width="280" src="https://avatars.githubusercontent.com/u/224968108?s=400&u=5f0d42cbbdc046d02efc8c21b6e8989ec24810cf&v=4" style="border-radius: 50%;">
 
 I am a **full-stack developer** skilled in both front-end and back-end development. I specialize in the **MERN stack** and other modern technologies to create seamless user experiences and efficient solutions.
 
@@ -24,7 +24,7 @@ I am a **full-stack developer** skilled in both front-end and back-end developme
 - 🔭 I'm currently working on **MERN Stack Projects**
 - 🌱 I'm currently learning **Advanced Full-Stack Development**
 - 💬 Ask me about **React, Node.js, MongoDB, JavaScript**
-- 📫 Reach me at **[LinkedIn](https://www.linkedin.com/in/rishirajsinh-rathod/)**
+- 📫 Reach me at **rishirajsinh.rathod.cg@gmail.com**
 - 🌐 Check out my **[Portfolio](https://rishirajsinh-rathod.netlify.app/)**
 - ⚡ Fun fact: *I founded an EdTech startup at just 14!*
 
@@ -148,33 +148,6 @@ I am a **full-stack developer** skilled in both front-end and back-end developme
 
 ---
 
-<!-- GitHub Stats Section -->
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rishirajsinh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8245EC&icon_color=8245EC&text_color=c9d1d9" width="48%" alt="GitHub Stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rishirajsinh&theme=tokyonight&hide_border=true&background=0D1117&ring=8245EC&fire=8245EC&currStreakLabel=8245EC" width="48%" alt="GitHub Streak"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishirajsinh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8245EC&text_color=c9d1d9" width="40%" alt="Top Languages"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rishirajsinh&bg_color=0D1117&color=8245EC&line=8245EC&point=FFFFFF&area_color=8245EC&area=true&hide_border=true" width="95%" alt="Contribution Graph"/>
-</div>
-
----
-
-<!-- Trophy Section -->
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rishirajsinh&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=15" alt="Trophies"/>
-</div>
-
----
-
 <!-- Connect Section -->
 ## 🤝 Connect With Me
 
@@ -191,8 +164,14 @@ I am a **full-stack developer** skilled in both front-end and back-end developme
   <a href="https://github.com/rishirajsinh" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>&nbsp;
+  <a href="https://leetcode.com/u/Rishirajsinh/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>&nbsp;
   <a href="https://rishirajsinh-rathod.netlify.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-8245EC?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/>
+  </a>&nbsp;
+  <a href="mailto:rishirajsinh.rathod.cg@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </div>
 
@@ -203,14 +182,7 @@ I am a **full-stack developer** skilled in both front-end and back-end developme
   <img src="https://komarev.com/ghpvc/?username=rishirajsinh&color=8245EC&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
 </div>
 
-<!-- Snake Animation -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rishirajsinh/rishirajsinh/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rishirajsinh/rishirajsinh/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/rishirajsinh/rishirajsinh/output/github-snake-dark.svg" />
-  </picture>
-</div>
+
 
 <!-- Footer -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
